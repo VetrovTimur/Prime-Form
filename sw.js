@@ -1,4 +1,4 @@
-const CACHE_NAME = 'prime-form-v1';
+const CACHE_NAME = 'prime-form-v2';
 const isDev = self.location.hostname === 'localhost' || self.location.hostname === '127.0.0.1';
 
 const APP_SHELL = [
