@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vetrovtimur.github.io/Prime-Form/sitemap.xml
